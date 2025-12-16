@@ -1,0 +1,16 @@
+{
+  "name": "backend_connectivity",
+  "version": "1.0.0",
+  "description": "How to connect Database",
+  "keywords": [
+    "javascript",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Badal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
